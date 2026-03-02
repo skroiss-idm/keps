@@ -1,0 +1,53 @@
+Column,Taxonomic group
+SARS_CoV2_N1,COVID-19
+SARS_CoV2_N2,COVID-19
+SARS_CoV2_E,COVID-19
+Pan-PV,Polio
+Pan-PV-mdf,Polio
+PV2-CDC,Polio
+PV2-mdf,Polio
+Sabin1,Polio
+Sabin2,Polio
+Sabin3,Polio
+VDPV1,Polio
+VDPV2,Polio
+VDPV3,Polio
+WPV1,Polio
+WEAF-WPV1,Polio
+AFR-WPV3,Polio
+AFR-WPV3-mdf,Polio
+SOAS-WPV3,Polio
+SOAS-WPV3-mdf,Polio
+WPV3-mdf,Polio
+Adenovirus_40-41,Enteric viruses
+Rotavirus,Enteric viruses
+Norovirus_GI,Enteric viruses
+Norovirus_GII,Enteric viruses
+Pan-EV,Polio
+Sapovirus_I-II-IV-V,Enteric viruses
+Campylobacter-16S,Campylobacter and cholera 
+C.jejuni-coli,Campylobacter and cholera 
+C.difficile,Campylobacter and cholera 
+EAEC_aaiC,E. coli 
+EAEC_aatA,E. coli 
+EPEC-bfpA,E. coli 
+EPEC_eae,E. coli 
+ETEC_LT,E. coli 
+ETEC_STh,E. coli 
+ETEC_STp,E. coli 
+Salmonella spp.,Salmonella 
+S.enteritidis,Salmonella 
+S.ParatyphiA,Salmonella 
+S.Typhi,Salmonella 
+S.Typhimurium,Salmonella 
+Shigella spp.,Shigella 
+S.flexneri-6,Shigella 
+S.flexneri-non6,Shigella 
+S.sonnei,Shigella 
+V.cholerae,Campylobacter and cholera 
+V.parahaemolyticus,Campylobacter and cholera 
+Cryptosporidium_CowP,Protozoa
+E.histolytica,Protozoa
+Giardia,Protozoa
+SHV,AMR
+SHV238-40-SE-SK,AMR
