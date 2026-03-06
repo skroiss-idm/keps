@@ -1,54 +1,54 @@
-Column,Taxonomic group,Closest match,Match score
-SARS CoV2 N1,COVID-19,SARSCOV2_N1,1
-SARS CoV2 N2,COVID-19,SARS_COV2_N2,1
-SARS CoV2 E,COVID-19,SARS_COV2_E,1
-Pan-PV,Polio,PANPV,1
-Pan-PV-mdf,Polio,PANPVMDF,1
-PV2-CDC,Polio,PV2,0.666666667
-PV2-mdf,Polio,PV2MDF,1
-Sabin1,Polio,SABIN1,1
-Sabin2,Polio,SABIN2,1
-Sabin3,Polio,SABIN3,1
-VDPV1,Polio,VDPV1,1
-VDPV2,Polio,VDPV2,1
-VDPV3,Polio,VDPV3,1
-WPV1,Polio,WPV1,1
-WEAF-WPV1,Polio,WEAFWPV1,1
-AFR-WPV3,Polio,AFRWPV3,1
-AFR-WPV3-mdf,Polio,AFRWPV3MDF,1
-SOAS-WPV3,Polio,SOASWPV3,1
-SOAS-WPV3-mdf,Polio,SOASWPV3MDF,1
-WPV3-mdf,Polio,WPV3MDF,1
-Adenovirus 40-41,Enteric viruses,ADENOVIRUS4041,1
-Rotavirus,Enteric viruses,ROTAVIRUS,1
-Norovirus GI,Enteric viruses,NOROVIRUS_GI,1
-Norovirus GII,Enteric viruses,NOROVIRUS_GII,1
-Pan-EV,Polio,PANEV,1
-Sapovirus I-II-IV-V,Enteric viruses,SAPOVIRUSIIIIVV,1
-Campylobacter-16S,Campylobacter and cholera ,CAMPYLOBACTER16S,1
-C. jejuni-coli,Campylobacter and cholera ,CJEJUNICOLI,1
-C. difficile,Campylobacter and cholera ,CDIFFICILE,1
-EAEC aaiC,E. coli ,EAEC_AAIC,1
-EAEC aatA,E. coli ,EAEC_AATA,1
-EPEC bfpA,E. coli ,EPEC_BFPA,1
-EPEC eae,E. coli ,EPEC_EAE,1
-ETEC LT,E. coli ,ETECLT,1
-ETEC STh,E. coli ,ETECSTH,1
-ETEC STp,E. coli ,ETECSTP,1
-Salmonella spp.,Salmonella ,SALMONELLASPP,1
-S. enteritidis,Salmonella ,SENTERITIDIS,1
-S. paratyphi A,Salmonella ,SPARATYPHIA,1
-S. typhi,Salmonella ,STYPHI,1
-S. typhimurium,Salmonella ,STYPHIMURIUM,1
-Shigella spp.,Shigella ,SHIGELLASPP,1
-S. flexneri 6,Shigella ,SFLEXNERI6,1
-S. flexneri non6,Shigella ,SFLEXNERINON6,1
-S. sonnei,Shigella ,SSONNEI,1
-V. cholerae,Campylobacter and cholera ,VCHOLERAE,1
-V. parahaemolyticus,Campylobacter and cholera ,VPARAHAEMOLYTICUS,1
-Cryptosporidium CowP,Protozoa,CRYPTOSPORIDIUM_COWP,1
-E. histolytica,Protozoa,EHISTOLYTICA,1
-Giardia,Protozoa,GIARDIA,1
-SHV,AMR,SHV,1
-SHV238-40-SE-SK,AMR,SHV23840SESK,1
-WPV3,Polio,WPV3,1
+Column,Taxonomic group,Closest match,Match score,Group,Final name
+SHV,AMR,SHV,1,,
+SHV238-40-SE-SK,AMR,SHV23840SESK,1,,
+C. difficile,Campylobacter and cholera ,CDIFFICILE,1,,
+C. jejuni-coli,Campylobacter and cholera ,CJEJUNICOLI,1,Bacterial,C. jejuni-coli
+Campylobacter-16S,Campylobacter and cholera ,CAMPYLOBACTER16S,1,,
+V. cholerae,Campylobacter and cholera ,VCHOLERAE,1,Bacterial,V. cholerae
+V. parahaemolyticus,Campylobacter and cholera ,VPARAHAEMOLYTICUS,1,,
+SARS CoV2 E,COVID-19,SARS_COV2_E,1,Viral,SARS CoV2
+SARS CoV2 N1,COVID-19,SARSCOV2_N1,1,Viral,SARS CoV2
+SARS CoV2 N2,COVID-19,SARS_COV2_N2,1,Viral,SARS CoV2
+EAEC aaiC,E. coli ,EAEC_AAIC,1,Bacterial,EAEC aaiC
+EAEC aatA,E. coli ,EAEC_AATA,1,Bacterial,EAEC aatA
+EPEC bfpA,E. coli ,EPEC_BFPA,1,Bacterial,EPEC bfpA
+EPEC eae,E. coli ,EPEC_EAE,1,Bacterial,EPEC eae
+ETEC LT,E. coli ,ETECLT,1,Bacterial,ETEC LT
+ETEC STh,E. coli ,ETECSTH,1,Bacterial,ETEC STh
+ETEC STp,E. coli ,ETECSTP,1,Bacterial,ETEC STp
+Adenovirus 40-41,Enteric viruses,ADENOVIRUS4041,1,Viral,Adenovirus 40-41
+Norovirus GI,Enteric viruses,NOROVIRUS_GI,1,Viral,Norovirus GI
+Norovirus GII,Enteric viruses,NOROVIRUS_GII,1,Viral,Norovirus GII
+Rotavirus,Enteric viruses,ROTAVIRUS,1,Viral,Rotavirus
+Sapovirus I-II-IV-V,Enteric viruses,SAPOVIRUSIIIIVV,1,Viral,Sapovirus I-II-IV-V
+AFR-WPV3,Polio,AFRWPV3,1,Viral,Polio WPV
+AFR-WPV3-mdf,Polio,AFRWPV3MDF,1,Viral,Polio WPV
+Pan-EV,Polio,PANEV,1,Viral,Pan-EV
+Pan-PV,Polio,PANPV,1,,
+Pan-PV-mdf,Polio,PANPVMDF,1,,
+PV2-CDC,Polio,PV2,0.666666667,Viral,Polio WPV
+PV2-mdf,Polio,PV2MDF,1,Viral,Polio WPV
+Sabin1,Polio,SABIN1,1,Viral,Polio Sabin
+Sabin2,Polio,SABIN2,1,Viral,Polio Sabin
+Sabin3,Polio,SABIN3,1,Viral,Polio Sabin
+SOAS-WPV3,Polio,SOASWPV3,1,Viral,Polio WPV
+SOAS-WPV3-mdf,Polio,SOASWPV3MDF,1,Viral,Polio WPV
+VDPV1,Polio,VDPV1,1,Viral,Polio VDPV
+VDPV2,Polio,VDPV2,1,Viral,Polio VDPV
+VDPV3,Polio,VDPV3,1,Viral,Polio VDPV
+WEAF-WPV1,Polio,WEAFWPV1,1,Viral,Polio WPV
+WPV1,Polio,WPV1,1,Viral,Polio WPV
+WPV3,Polio,WPV3,1,Viral,Polio WPV
+WPV3-mdf,Polio,WPV3MDF,1,Viral,Polio WPV
+Cryptosporidium CowP,Protozoa,CRYPTOSPORIDIUM_COWP,1,,
+E. histolytica,Protozoa,EHISTOLYTICA,1,Protozoal,E. histolytica
+Giardia,Protozoa,GIARDIA,1,Protozoal,Giardia
+S. enteritidis,Salmonella ,SENTERITIDIS,1,Bacterial,Salmonella
+S. paratyphi A,Salmonella ,SPARATYPHIA,1,Bacterial,Salmonella
+S. typhi,Salmonella ,STYPHI,1,Bacterial,Salmonella
+S. typhimurium,Salmonella ,STYPHIMURIUM,1,Bacterial,Salmonella
+Salmonella spp.,Salmonella ,SALMONELLASPP,1,Bacterial,Salmonella
+S. flexneri 6,Shigella ,SFLEXNERI6,1,Bacterial,S. flexneri 6
+S. flexneri non6,Shigella ,SFLEXNERINON6,1,Bacterial,S. flexneri non6
+S. sonnei,Shigella ,SSONNEI,1,Bacterial,S. sonnei
+Shigella spp.,Shigella ,SHIGELLASPP,1,Bacterial,Shigella spp.

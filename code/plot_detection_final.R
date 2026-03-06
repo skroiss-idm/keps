@@ -31,10 +31,6 @@ df <- df %>%
     ) %>%
     filter(!is.na(round_by_date))
 
-
-library(dplyr)
-library(stringr)
-
 # helper: Ct <= 35 is positive; everything else (Und/NA/blank/etc.) is not positive
 is_pos <- function(x) {
     x_chr <- str_trim(as.character(x))
